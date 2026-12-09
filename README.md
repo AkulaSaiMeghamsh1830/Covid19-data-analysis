@@ -189,14 +189,6 @@ scikit-learn
 jupyter
 ```
 
-Run all cells top to bottom. The notebook also saves the charts into `images/`.
 
 ---
 
-## 👤 Author
-
-**[Your Name]**: [LinkedIn](https://www.linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username)
-
-## 📄 License
-
-Released under the MIT License. Data belongs to Worldometer and is used here for educational analysis.
